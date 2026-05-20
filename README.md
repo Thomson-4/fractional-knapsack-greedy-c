@@ -91,15 +91,6 @@ The Maximum profit gained = 240.00
 
 ---
 
-## Academic Details
-
-- **Institution:** REVA University, Bengaluru
-- **Course:** Design and Analysis of Algorithms (DAA)
-- **Academic Year:** 2024–25
-- **Semester:** 4th
-
----
-
 ## Author
 
 **Thomson Sunny**  
